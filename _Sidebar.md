@@ -1,0 +1,1 @@
+![](https://trianons.com.br/wp-content/uploads/2022/02/soulstone-logo-01.png)
